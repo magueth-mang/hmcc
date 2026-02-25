@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/mague/OneDrive/Documents/GitHub/mang-HMCC/src/app/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\r\nimport { buildPageMetadata } from \"@/app/lib/seo\";\r\nimport { HomePageClient } from \"@/components/home/HomePageClient\";\r\n\r\nexport const metadata: Metadata = buildPageMetadata({\r\n  title: \"Cabinet d'expertise comptable\",\r\n  description:\r\n    \"HMCC accompagne les entrepreneurs, dirigeants et independants en comptabilite, fiscalite, juridique, social et pilotage.\",\r\n  path: \"/\",\r\n  keywords: [\"expert comptable\", \"cabinet comptable\", \"comptabilite\", \"fiscalite\", \"HMCC\"],\r\n});\r\n\r\nexport default function Home() {\r\n  return <HomePageClient />;\r\n}\r\n\r\n"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;AAIO,MAAM,WAAqB,kBAAkB;IAClD,OAAO;IACP,aACE;IACF,MAAM;IACN,UAAU;QAAC;QAAoB;QAAqB;QAAgB;QAAa;KAAO;AAC1F;AAEe,SAAS;IACtB,qBAAO,8PAAC;;;;;AACV"}}]
+}
